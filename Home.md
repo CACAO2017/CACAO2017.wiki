@@ -1,8 +1,9 @@
 Welcome to the CACAO2017 wiki!
 
 Lieutenants:
-* Intermediaire Europe: @theostourm
-* Distributeurs Europe: @wowalid
-* Producteur Amerique Sud: @AnaisBel
-* Transformateur USA: @aprage16
+* Distributeur Europe: @wowalid
 * Distributeur Amerique :@danjud
+* Transformateur USA: @aprage16
+* Intermediaire Europe: @theostourm
+* Producteur Amerique Sud: @AnaisBel
+* Producteur Cote d’Ivoire: @antoineroson

@@ -1,4 +1,5 @@
 Welcome to the CACAO2017 wiki!
 
 Lieutenants:
-* intermediaireEurope: @theostourm
+* Intermediaire Europe: @theostourm
+* Distributeurs Europe: @wowalid
